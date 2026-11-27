@@ -9,6 +9,7 @@
     bat-extras.batdiff # cli
     bat-extras.batgrep # cli
     bat-extras.batman # cli
+    bibata-cursors
     blanket # sounds
     bottles # windows gaming
     btop # system monitor
