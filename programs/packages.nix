@@ -1,6 +1,5 @@
 {pkgs, ...}: {
   environment.systemPackages = with pkgs; [
-    adwsteamgtk # gaming
     anki-bin # flashcards
     apostrophe # markdown editor / previewer
     basedpyright # lsp
@@ -11,10 +10,8 @@
     bat-extras.batman # cli
     bibata-cursors
     blanket # sounds
-    bottles # windows gaming
     btop # system monitor
     calibre # ebooks
-    cartridges # gaming launcher
     dconf2nix # gnome nix
     dialect # translate
     diebahn # railway
@@ -53,7 +50,7 @@
     lutris # gaming
     mpv # media
     mypy # python
-    newsflash
+    newsflash # rss
     nil # lsp
     nodejs-slim
     obsidian # notes
@@ -64,8 +61,6 @@
     pyrefly # python
     pyright # python
     python3 # dev tools
-    renameutils # cli
-    resources # gnome circle system monitor
     ripgrep # cli
     rnote # drawing pad
     shortwave # radio media
