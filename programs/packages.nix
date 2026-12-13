@@ -79,6 +79,7 @@
     unzip # cli
     uv # python
     vscode-langservers-extracted # html css json lsp
+    wine # windows
     wl-clipboard # wayland clipboard commands
     wordbook # gnome dictionary
     yazi # cli
